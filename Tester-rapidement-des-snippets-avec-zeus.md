@@ -20,8 +20,7 @@ Après, j'ai créé quelques scripts et alias bash qui permettent de faire des o
 
 J'ai créé un script dans `/usr/bin` pour pouvoir l'associer à un raccourci clavier:
 
-```
-#!bash
+```bash
 #!/usr/bin/env bash
 
 killall zeus-linux-amd64
@@ -38,8 +37,7 @@ zeus start
 Si vous avez (on ne sait jamais!) une machine/système 32 bits, replacer la première ligne par:
 
 
-```
-#!bash
+```bash
 killall zeus
 ```
 L'avant-dernière ligne ne fait que lancer une session de terminal `tilix`, vous pouvez normalement juste le remplacer par `gnome-terminal` si c'est celui ci que vous possédez, sinon vous pouvez chercher la commande adéquate pour votre terminal (n'oublier pas le `&` à la fin) ou simplement commenter cette ligne pour ne pas avoir de terminal qui se lance.
@@ -48,8 +46,7 @@ L'avant-dernière ligne ne fait que lancer une session de terminal `tilix`, vous
 ### Créer rapidement un model ###
 dans `~/.bashrc` rajouter la fonction:
 
-```
-#!bash
+```bash
 
 function rgm() {
   zeus g model "$@" --no-test-framework
@@ -60,8 +57,7 @@ J'ai appelé la fonction `rgm` pour *rails generate model* mais vous pouvez choi
 
 Ensuite au lieu d’exécuter:
 
-```
-#!bash
+```bash
 
 rails generate model Foo col1:string col2:string
 rails db:migrate
@@ -70,8 +66,7 @@ rails db:migrate
 Qui va prendre quelques secondes, on lance:
 
 
-```
-#!bash
+```bash
 
 rgm Foo col1:string col2:string
 ```
@@ -82,8 +77,7 @@ qui s’exécutera en moins d'une seconde. Bien sûr le serveur `zeus` doit êtr
 Si les `n` derniers modèles que vous avez construit ne vous conviennent pas, pas de problème, rajouter cette fonction à `~/.bashrc`:
 
 
-```
-#!bash
+```bash
 
 function rdm() {
         n_args=$#
