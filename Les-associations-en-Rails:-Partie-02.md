@@ -141,11 +141,11 @@ Une simple requête directe en enlevant la limite nous le confirme:
 
 Pour le moment donc, le data model est plutôt du genre:
 
-![](https://bitbucket-assetroot.s3.amazonaws.com/repository/kM5M6XB/836171718-authors-books-erd.jpg?Signature=%2FG5Vss%2Bh83L1yXOx8z%2BxKNDjpBk%3D&Expires=1517778863&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ&versionId=Y8COVky3fDd_VBDMON9nLCPJBzOne3ZQ)
+[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part2_1.jpg]]
 
 La solution consiste à contraindre la clé étrangère `author_id` à être unique, pour avoir le data model suivant:
 
-![](https://bitbucket-assetroot.s3.amazonaws.com/repository/kM5M6XB/766052540-authors-books-erd-2.jpg?Signature=aMcU3GX82jRDmgSwGqdYbZT109g%3D&Expires=1517778863&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ&versionId=Amw1nSMpY_ho3niOK3MSDXwbVLGxMoly)
+[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part2_2.jpg]]
 
 Il y a deux façons de faire:
 
