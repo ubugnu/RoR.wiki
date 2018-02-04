@@ -14,7 +14,7 @@ On aimerait bien retrouver ces chapitres simplement en appelant `ahmed.chapters`
 D'abord générons les modèles:
 
 
-```
+```ruby
 #!ruby
 
 rails generate model author name:string
@@ -31,7 +31,7 @@ Maintenant, seul les méthodes `belongs_to` sont ajouté automatiquement par Rai
 Les trois modèles seront donc:
 
 
-```
+```ruby
 #!ruby
 
 class Chapter < ApplicationRecord
@@ -40,7 +40,7 @@ end
 
 ```
 
-```
+```ruby
 #!ruby
 
 class Book < ApplicationRecord
@@ -49,7 +49,7 @@ class Book < ApplicationRecord
 end
 ```
 
-```
+```ruby
 #!ruby
 
 class Author < ApplicationRecord
@@ -60,7 +60,7 @@ end
 Voyons ce que donne cette structure:
 
 
-```
+```ruby
 #!ruby
 
 2.4.0 :001 > ahmed = Author.new name: "Ahmed"
@@ -136,7 +136,7 @@ Voyons comment ça marche:
 D'abord on génère les modèles:
 
 
-```
+```ruby
 #!ruby
 
 rails generate model physician name:string
@@ -147,7 +147,7 @@ rails genetate model appointment date:date physician:belongs_to patient_belongs_
 Ensuite, on ajoute les `has_many` et `has_many :through`:
 
 
-```
+```ruby
 #!ruby
 
 class Physician
@@ -157,7 +157,7 @@ end
 ```
 
 
-```
+```ruby
 #!ruby
 
 class Chapter
@@ -169,7 +169,7 @@ end
 La classe `Chapter` comprend déjà les `belongs_to` (généré automatiquement), et n'a pas a être éditée:
 
 
-```
+```ruby
 #!ruby
 
 class Appointment
@@ -181,7 +181,7 @@ end
 Maintenant prenons un exemple concret:
 
 
-```
+```ruby
 #!ruby
 
 2.4.0 :001 > dr_ahmed = Physician.new name: "Dr. Ahmed"
