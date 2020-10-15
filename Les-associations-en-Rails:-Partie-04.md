@@ -239,4 +239,4 @@ Keltoum
 ```
 ### ERD ###
 
-[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part4_1.jpg]]
+[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part4_2.jpg]]
