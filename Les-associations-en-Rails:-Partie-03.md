@@ -83,4 +83,4 @@ Plusieurs remarques s'imposent:
 
 ### ERD ###
 
-[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part3_1.jpg]]
+[[https://github.com/ubugnu/RoR/blob/master/imgs/assoc_part3_01.jpg]]
